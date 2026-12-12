@@ -1,0 +1,1150 @@
+{
+  "title": "The Correct Width of a Corridor",
+  "author": "Ethelred Fernsby",
+  "dateSpan": "9 March 2016 – 9 March 2030",
+  "pdfUrl": "/the-correct-width-of-a-corridor.pdf",
+  "pdfFileName": "The-Correct-Width-of-a-Corridor-Ethelred-Fernsby.pdf",
+  "fileSizeBytes": 4135383,
+  "totalPages": 818,
+  "frontmatterPages": 9,
+  "bodyPages": 808,
+  "totalWords": 287649,
+  "chapterCount": 72,
+  "trimSize": "156 × 234 mm (Royal Octavo)",
+  "typography": "EB Garamond & Cormorant Garamond",
+  "books": [
+    {
+      "part": "Book I",
+      "title": "Seventy-Eight Centimetres (2016–2019)",
+      "chaptersRange": [
+        1,
+        14
+      ],
+      "startPage": 1
+    },
+    {
+      "part": "Book II",
+      "title": "The Lockdown Grid (2020–2021)",
+      "chaptersRange": [
+        15,
+        23
+      ],
+      "startPage": 168
+    },
+    {
+      "part": "Book III",
+      "title": "Corridors of the East Block (2021–2024)",
+      "chaptersRange": [
+        24,
+        40
+      ],
+      "startPage": 262
+    },
+    {
+      "part": "Book IV",
+      "title": "Mock Examinations (2025–2026)",
+      "chaptersRange": [
+        41,
+        50
+      ],
+      "startPage": 453
+    },
+    {
+      "part": "Book V",
+      "title": "Eighteen Centimetres on the Chain (2026–2028)",
+      "chaptersRange": [
+        51,
+        62
+      ],
+      "startPage": 569
+    },
+    {
+      "part": "Book VI",
+      "title": "The Final Measure (2028–2030)",
+      "chaptersRange": [
+        63,
+        72
+      ],
+      "startPage": 703
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "The Brass-Edged Ruler",
+      "dateSpan": "9 March 2016 – 19 April 2016",
+      "age": 6,
+      "schoolYear": "Year 1 (Rye Lane Primary)",
+      "keyLocations": [
+        "14 St Jude's Terrace hall & stairs",
+        "Rye Lane Primary Room 3"
+      ],
+      "wordCount": 5913,
+      "startPage": 2,
+      "pageCount": 14,
+      "excerpt": "I am six years old today. My bed is ninety centimetres wide and one hundred and ninety centimetres long. When I lie flat on my back with my heels against the bottom rail, there is seventy-two centimetres of empty mattres…"
+    },
+    {
+      "number": 2,
+      "title": "Party-Wall Plaster",
+      "dateSpan": "28 April 2016 – 18 July 2016",
+      "age": 6,
+      "schoolYear": "Year 1",
+      "keyLocations": [
+        "14 St Jude's Terrace landing & attic",
+        "Peckham Rye pavement"
+      ],
+      "wordCount": 5657,
+      "startPage": 16,
+      "pageCount": 14,
+      "excerpt": "At 07:42 I stood in the ground-floor hall of 14 St Jude’s Terrace with my 30 cm wooden ruler. The hall is 78 cm wide from the plaster of the left wall to the plaster of the right wall. My shoulders are 29 cm wide when I …"
+    },
+    {
+      "number": 3,
+      "title": "Fourteen Risers, Eleven Treads",
+      "dateSpan": "5 September 2016 – 14 December 2016",
+      "age": 6,
+      "schoolYear": "Year 2 (begins Sept 2016)",
+      "keyLocations": [
+        "Rye Lane Primary cloakroom",
+        "St Jude's Terrace street frontage"
+      ],
+      "wordCount": 5150,
+      "startPage": 30,
+      "pageCount": 13,
+      "excerpt": "I am six and a half years old. Today is the first morning of Year Two at Rye Lane Primary School, and my new shoes are black leather with Velcro straps instead of laces. Each shoe measures twenty-one centimetres from the…"
+    },
+    {
+      "number": 4,
+      "title": "The Seventh Birthday Ledger",
+      "dateSpan": "12 January 2017 – 9 March 2017",
+      "age": "6 turning 7",
+      "schoolYear": "Year 2",
+      "keyLocations": [
+        "14 St Jude's Terrace kitchen table",
+        "Dulwich bus 12"
+      ],
+      "wordCount": 5575,
+      "startPage": 43,
+      "pageCount": 13,
+      "excerpt": "At four o’clock I sat on the lower deck of the number 12 bus with my mother. The bus was travelling north from Dulwich towards Peckham. Outside the window, the pavements were wet from rain that had stopped at half past t…"
+    },
+    {
+      "number": 5,
+      "title": "Key Stage One Seating",
+      "dateSpan": "22 March 2017 – 20 July 2017",
+      "age": 7,
+      "schoolYear": "Year 2 (KS1 SATs)",
+      "keyLocations": [
+        "Rye Lane Primary hall",
+        "Rye Lane alley"
+      ],
+      "wordCount": 4948,
+      "startPage": 56,
+      "pageCount": 13,
+      "excerpt": "I turned seven on the ninth of March, and my shoulders now measure thirty-one centimetres from the outer bone of the left arm to the outer bone of the right arm when I press my elbows flat against my ribs. In the ground-…"
+    },
+    {
+      "number": 6,
+      "title": "The Unpainted Skirting",
+      "dateSpan": "6 September 2017 – 19 December 2017",
+      "age": 7,
+      "schoolYear": "Year 3 (KS2 begins Sept 2017)",
+      "keyLocations": [
+        "14 St Jude's Terrace under-stairs cupboard",
+        "Rye Lane Primary playground"
+      ],
+      "wordCount": 5124,
+      "startPage": 69,
+      "pageCount": 13,
+      "excerpt": "Year Three began on a dry Wednesday morning with pale grey clouds sitting low above the terraced roofs of Peckham. Entering Key Stage Two meant moving from the ground-floor infants wing into the upper corridor on the fir…"
+    },
+    {
+      "number": 7,
+      "title": "Mr Pymm's Milk Bottles",
+      "dateSpan": "10 January 2018 – 9 March 2018",
+      "age": "7 turning 8",
+      "schoolYear": "Year 3",
+      "keyLocations": [
+        "Attic window of No. 14",
+        "Front path of No. 12"
+      ],
+      "wordCount": 3907,
+      "startPage": 82,
+      "pageCount": 10,
+      "excerpt": "Spring term started with three days of grey drizzle that left water standing two centimetres deep in the sunken paving slab outside number twelve’s broken gate. Because I walk the same path out of 14 St Jude’s Terrace ev…"
+    },
+    {
+      "number": 8,
+      "title": "A Fourth Form in the Briefcase",
+      "dateSpan": "18 April 2018 – 24 July 2018",
+      "age": 8,
+      "schoolYear": "Year 3",
+      "keyLocations": [
+        "Lordship Lane",
+        "Gareth's Vauxhall estate",
+        "St Bede's car park"
+      ],
+      "wordCount": 4244,
+      "startPage": 92,
+      "pageCount": 11,
+      "excerpt": "Summer term began two days after Easter, and the mornings grew light enough by seven o’clock that I no longer needed the forty-watt landing bulb switched on when I walked downstairs for breakfast. Without artificial ligh…"
+    },
+    {
+      "number": 9,
+      "title": "The Margate Promenade Receipt",
+      "dateSpan": "4 August 2018 – 31 August 2018",
+      "age": 8,
+      "schoolYear": "Year 3 Summer Holiday",
+      "keyLocations": [
+        "Margate sea-wall",
+        "Victoria train / M2 coach layby"
+      ],
+      "wordCount": 4012,
+      "startPage": 103,
+      "pageCount": 11,
+      "excerpt": "August in Peckham stays humid inside Victorian terraced houses because the dark slate roofs hold heat until three in the morning. Upstairs in my bedroom, the thermometer mounted beside the doorframe stayed at twenty-four…"
+    },
+    {
+      "number": 10,
+      "title": "The Two Desks in the Parlour",
+      "dateSpan": "5 September 2018 – 18 December 2018",
+      "age": 8,
+      "schoolYear": "Year 4 (begins Sept 2018)",
+      "keyLocations": [
+        "14 St Jude's Terrace front parlour",
+        "Rye Lane Primary Year 4 room"
+      ],
+      "wordCount": 3912,
+      "startPage": 114,
+      "pageCount": 10,
+      "excerpt": "Year Four began on a clear, dry Wednesday morning with pale sunlight cutting obliquely across the brick corner of Rye Lane Primary School, throwing a forty-degree shadow from the iron bell-tower onto the tarmac playgroun…"
+    },
+    {
+      "number": 11,
+      "title": "The Assembly Choir Rule",
+      "dateSpan": "8 January 2019 – 9 March 2019",
+      "age": "8 turning 9",
+      "schoolYear": "Year 4",
+      "keyLocations": [
+        "Rye Lane Primary assembly hall",
+        "Peckham Library"
+      ],
+      "wordCount": 4253,
+      "startPage": 124,
+      "pageCount": 11,
+      "excerpt": "Spring term started on a cold, dry Tuesday morning with hard grey frost rimming the slate ridges of St Jude’s Terrace and turning the concrete kerb along Rye Lane chalk-white. Inside 14 St Jude’s Terrace, my bedroom wall…"
+    },
+    {
+      "number": 12,
+      "title": "Hannah Lind’s Return to Number Twenty-Two",
+      "dateSpan": "22 April 2019 – 23 July 2019",
+      "age": 9,
+      "schoolYear": "Year 4",
+      "keyLocations": [
+        "St Jude's Terrace pavement & No. 22 gate",
+        "Rye Lane Primary corridor"
+      ],
+      "wordCount": 4199,
+      "startPage": 135,
+      "pageCount": 12,
+      "excerpt": "Easter Monday fell late in April this year, bringing four consecutive days of pale, cloudless sunlight that heated the slate roofs along St Jude’s Terrace until the air inside my attic-facing landing smelled dryly of war…"
+    },
+    {
+      "number": 13,
+      "title": "The Surveyor's Tape in the Hedge",
+      "dateSpan": "1 August 2019 – 2 September 2019",
+      "age": 9,
+      "schoolYear": "Year 4 Summer",
+      "keyLocations": [
+        "St Jude's Terrace front garden wall",
+        "Peckham Rye corner shop"
+      ],
+      "wordCount": 3678,
+      "startPage": 147,
+      "pageCount": 10,
+      "excerpt": "August opened hot and airless across Southwark, with pale grey dust settling along the privet leaves of St Jude’s Terrace until the whole street looked slightly chalked. Inside 14 St Jude’s Terrace, my parents kept the f…"
+    },
+    {
+      "number": 14,
+      "title": "The Woman at Number Twelve",
+      "dateSpan": "4 September 2019 – 20 December 2019",
+      "age": 9,
+      "schoolYear": "Year 5 (begins Sept 2019)",
+      "keyLocations": [
+        "Rear yards of No. 12 and No. 14",
+        "Peckham Rye Overground bridge"
+      ],
+      "wordCount": 4268,
+      "startPage": 157,
+      "pageCount": 11,
+      "excerpt": "Year Five at Rye Lane Primary moved us down the far end of the upper concrete corridor into Room Ten, directly above the main dining hall kitchen extractors. Whenever the catering staff switched on the steel oven fans at…"
+    },
+    {
+      "number": 15,
+      "title": "Ten Years in an Empty Street",
+      "dateSpan": "6 January 2020 – 23 March 2020",
+      "age": "9 turning 10",
+      "schoolYear": "Year 5",
+      "keyLocations": [
+        "14 St Jude's Terrace whole house",
+        "Bellenden Road"
+      ],
+      "wordCount": 3497,
+      "startPage": 169,
+      "pageCount": 10,
+      "excerpt": "Spring term opened cold and overcast across Peckham, with a thin film of damp grey grit clinging to the sandstone window sills along St Jude’s Terrace until the midday sun cleared the chimney pots around twelve thirty. I…"
+    },
+    {
+      "number": 16,
+      "title": "Home Curriculum, Unit Four",
+      "dateSpan": "25 March 2020 – 29 May 2020",
+      "age": 10,
+      "schoolYear": "Year 5 (Lockdown)",
+      "keyLocations": [
+        "14 St Jude's Terrace stairwell",
+        "Attic landing"
+      ],
+      "wordCount": 4184,
+      "startPage": 179,
+      "pageCount": 11,
+      "excerpt": "By Wednesday morning of the first lockdown week, the silence outside 14 St Jude’s Terrace felt thick and unnatural, as though someone had removed half the engines in Southwark overnight. Usually Rye Lane carried a contin…"
+    },
+    {
+      "number": 17,
+      "title": "The Thirty-Eight Centimetre Shadow",
+      "dateSpan": "1 June 2020 – 31 August 2020",
+      "age": 10,
+      "schoolYear": "Year 5 Summer",
+      "keyLocations": [
+        "Ground-floor corridor of No. 14",
+        "Front step between No. 12 and No. 14"
+      ],
+      "wordCount": 3527,
+      "startPage": 190,
+      "pageCount": 10,
+      "excerpt": "By the first Monday of June, the lockdown rules shifted slightly so primary schools could admit Reception, Year One, and Year Six classes in small rigid bubbles, while Year Five remained at home behind dining chairs and …"
+    },
+    {
+      "number": 18,
+      "title": "The Back-Gate Photograph",
+      "dateSpan": "3 September 2020 – 18 December 2020",
+      "age": 10,
+      "schoolYear": "Year 6 (begins Sept 2020)",
+      "keyLocations": [
+        "Rye Lane",
+        "St Jude's Terrace façade"
+      ],
+      "wordCount": 4078,
+      "startPage": 200,
+      "pageCount": 11,
+      "excerpt": "Year Six began on a bright, dry Thursday morning with white painted arrows stencilled along Rye Lane Primary’s tarmac playground so children walked in spaced single-file queues without crossing year-group bubbles. Mrs Os…"
+    },
+    {
+      "number": 19,
+      "title": "The Coal-Drop Padlock",
+      "dateSpan": "4 January 2021 – 9 March 2021",
+      "age": "10 turning 11",
+      "schoolYear": "Year 6 (Winter Lockdown)",
+      "keyLocations": [
+        "14 St Jude's Terrace basement stairs",
+        "Kitchen"
+      ],
+      "wordCount": 3788,
+      "startPage": 211,
+      "pageCount": 10,
+      "excerpt": "On Tuesday morning, 5 January, snow-slush gathered thinly inside the iron railings along St Jude’s Terrace while frost misted the single-glazed parlour bay window from floor to ceiling. Primary schools across London clos…"
+    },
+    {
+      "number": 20,
+      "title": "The Return to Rye Lane",
+      "dateSpan": "10 March 2021 – 16 April 2021",
+      "age": 11,
+      "schoolYear": "Year 6 (Post-Lockdown)",
+      "keyLocations": [
+        "Rye Lane Primary corridor",
+        "Peckham Road crossing"
+      ],
+      "wordCount": 4058,
+      "startPage": 221,
+      "pageCount": 11,
+      "excerpt": "Return to Rye Lane Primary on the second week of March felt less like an emotional reunion and more like stepping straight back onto a freshly swept railway platform where the bench paint had dried overnight. Thirty Year…"
+    },
+    {
+      "number": 21,
+      "title": "The Bus-Route Log",
+      "dateSpan": "19 April 2021 – 21 May 2021",
+      "age": 11,
+      "schoolYear": "Year 6",
+      "keyLocations": [
+        "Bus 37 & P13",
+        "East Dulwich Grove"
+      ],
+      "wordCount": 3344,
+      "startPage": 232,
+      "pageCount": 9,
+      "excerpt": "Summer term reopened on Monday, 19 April under bright white cloud and sharp gusty east wind that rattled loose slate edges above the Rye Lane chemist’s sign. Inside Year Six Room Twelve, Mr Walsh handed out thick green r…"
+    },
+    {
+      "number": 22,
+      "title": "The Allocation Letter",
+      "dateSpan": "24 May 2021 – 21 July 2021",
+      "age": 11,
+      "schoolYear": "Year 6",
+      "keyLocations": [
+        "Rye Lane Primary",
+        "East Dulwich Grove"
+      ],
+      "wordCount": 3505,
+      "startPage": 241,
+      "pageCount": 10,
+      "excerpt": "Secondary school transition paperwork arrived through Rye Lane’s postboxes in early spring, yet inside 14 St Jude’s Terrace neither parent held a single evening discussion with me about school open mornings, prospectus b…"
+    },
+    {
+      "number": 23,
+      "title": "Uniform Fittings on Rye Lane",
+      "dateSpan": "26 July 2021 – 31 August 2021",
+      "age": 11,
+      "schoolYear": "Summer Transition",
+      "keyLocations": [
+        "Peckham outfitters",
+        "14 St Jude's Terrace kitchen"
+      ],
+      "wordCount": 3829,
+      "startPage": 251,
+      "pageCount": 11,
+      "excerpt": "By the final Monday of July, summer heat pressed steadily onto the slate roofs of St Jude’s Terrace until the sixty-centimetre central brick pier between number twelve and number fourteen smelled faintly of warm dry ceme…"
+    },
+    {
+      "number": 24,
+      "title": "East Block, Corridor E",
+      "dateSpan": "2 September 2021 – 22 October 2021",
+      "age": 11,
+      "schoolYear": "Year 7 (Alderwick Academy begins)",
+      "keyLocations": [
+        "Alderwick Academy East Block",
+        "Classroom E14"
+      ],
+      "wordCount": 4031,
+      "startPage": 263,
+      "pageCount": 12,
+      "excerpt": "Thursday, 2 September opened bright and cool across South London, with Year Seven pupils arriving alone across Alderwick Academy’s red-brick courtyard ahead of older years who remained home until Friday registration. Lea…"
+    },
+    {
+      "number": 25,
+      "title": "The Margin of the Exercise Book",
+      "dateSpan": "1 November 2021 – 17 December 2021",
+      "age": 11,
+      "schoolYear": "Year 7",
+      "keyLocations": [
+        "14 St Jude's Terrace dining table",
+        "Alderwick bus stop"
+      ],
+      "wordCount": 3481,
+      "startPage": 275,
+      "pageCount": 10,
+      "excerpt": "Autumn half-term closed on Sunday night beneath steady cold drizzle that washed fallen plane-tree leaves flat into black mats along St Jude’s Terrace kerbstones. Returning across Alderwick Academy’s red-brick courtyard a…"
+    },
+    {
+      "number": 26,
+      "title": "The Missing Fire Door",
+      "dateSpan": "5 January 2022 – 9 March 2022",
+      "age": "11 turning 12",
+      "schoolYear": "Year 7",
+      "keyLocations": [
+        "St Bede's annex, Dulwich",
+        "Dulwich Common"
+      ],
+      "wordCount": 4057,
+      "startPage": 285,
+      "pageCount": 11,
+      "excerpt": "January returned cold and damp across Southwark, turning pavement moss slick along Rye Lane and keeping every tall metal window frame inside Alderwick’s East Block cranked open ten centimetres by strict borough winter ve…"
+    },
+    {
+      "number": 27,
+      "title": "Three Steps Behind Toby",
+      "dateSpan": "21 March 2022 – 20 May 2022",
+      "age": 12,
+      "schoolYear": "Year 7",
+      "keyLocations": [
+        "Alderwick Academy courtyard",
+        "Dulwich Library"
+      ],
+      "wordCount": 3513,
+      "startPage": 296,
+      "pageCount": 10,
+      "excerpt": "Late March brought pale wind-washed sunlight across Dulwich Village and sharp afternoon squalls that rattled the grey wire mesh along Alderwick Academy’s rugby fence. Two weeks after my twelfth birthday, staff timetable …"
+    },
+    {
+      "number": 28,
+      "title": "The E14 Bookcase Backing",
+      "dateSpan": "23 May 2022 – 22 July 2022",
+      "age": 12,
+      "schoolYear": "Year 7",
+      "keyLocations": [
+        "Alderwick Classroom E14",
+        "East Dulwich Grove"
+      ],
+      "wordCount": 4223,
+      "startPage": 306,
+      "pageCount": 12,
+      "excerpt": "By late May, warm dry afternoon air drifted down East Block Corridor E through tilted transom vents, carrying the faint dry smell of cut playing-field grass from outside—a sweet, damp green scent I shut out swiftly whene…"
+    },
+    {
+      "number": 29,
+      "title": "The Bolt on the Cellar",
+      "dateSpan": "5 September 2022 – 16 December 2022",
+      "age": 12,
+      "schoolYear": "Year 8 (begins Sept 2022)",
+      "keyLocations": [
+        "14 St Jude's Terrace cellar door & coat rack",
+        "Alderwick science block"
+      ],
+      "wordCount": 4456,
+      "startPage": 318,
+      "pageCount": 12,
+      "excerpt": "Year Eight opened on Monday morning, 5 September beneath warm damp grey clouds that trapped diesel bus exhaust low along East Dulwich Grove. Stepping through Alderwick Academy’s tall iron pedestrian gate at eight twenty-…"
+    },
+    {
+      "number": 30,
+      "title": "The Raincoat at Denmark Hill",
+      "dateSpan": "9 January 2023 – 9 March 2023",
+      "age": "12 turning 13",
+      "schoolYear": "Year 8",
+      "keyLocations": [
+        "Denmark Hill station",
+        "Champion Hill"
+      ],
+      "wordCount": 4305,
+      "startPage": 330,
+      "pageCount": 12,
+      "excerpt": "January opened grey and wet across Southwark, bringing persistent drizzle that blackened the pointing along St Jude’s Terrace and turned the morning bus lanes along East Dulwich Grove into slow splashing queues before ha…"
+    },
+    {
+      "number": 31,
+      "title": "Toby in the Hallway",
+      "dateSpan": "20 March 2023 – 21 July 2023",
+      "age": 13,
+      "schoolYear": "Year 8",
+      "keyLocations": [
+        "14 St Jude's Terrace hallway & first-floor landing"
+      ],
+      "wordCount": 4239,
+      "startPage": 342,
+      "pageCount": 12,
+      "excerpt": "Two weeks after my thirteenth birthday, spring term narrowed smoothly toward the Easter holiday while bright windy rain blew loose paper wrappers against Alderwick Academy’s East Block iron railings. Inside Year Eight Ph…"
+    },
+    {
+      "number": 32,
+      "title": "August Scaffold on Number Twelve",
+      "dateSpan": "28 July 2023 – 31 August 2023",
+      "age": 13,
+      "schoolYear": "Year 8 Summer",
+      "keyLocations": [
+        "Front facade of No. 12 & No. 14",
+        "First-floor window"
+      ],
+      "wordCount": 4261,
+      "startPage": 354,
+      "pageCount": 12,
+      "excerpt": "Summer holidays began on St Jude’s Terrace not with bird chatter or garden lawnmowers, which irritated my ears from six in the morning along Rye Lane alleys, but with the clean metallic clink-clank of hollow galvanised a…"
+    },
+    {
+      "number": 33,
+      "title": "Silent Detentions",
+      "dateSpan": "4 September 2023 – 15 December 2023",
+      "age": 13,
+      "schoolYear": "Year 9 (begins Sept 2023)",
+      "keyLocations": [
+        "Alderwick Year 9 corridor",
+        "Peckham bus 63"
+      ],
+      "wordCount": 4105,
+      "startPage": 366,
+      "pageCount": 12,
+      "excerpt": "Year Nine opened on Monday morning, 4 September beneath warm pale haze that made East Dulwich Grove smell sharply of hot tarmac and dry sycamore dust before half past eight. Entering Alderwick Academy’s red-brick courtya…"
+    },
+    {
+      "number": 34,
+      "title": "Clara Vance's Measured Elevations",
+      "dateSpan": "8 January 2024 – 9 March 2024",
+      "age": "13 turning 14",
+      "schoolYear": "Year 9",
+      "keyLocations": [
+        "12 St Jude's Terrace front hall",
+        "Threshold between No. 12 and No. 14"
+      ],
+      "wordCount": 3573,
+      "startPage": 378,
+      "pageCount": 10,
+      "excerpt": "Winter opened bitter and wet across Southwark on Monday morning, 8 January, turning mud along the Rye Lane rail arches grey-black and freezing puddles rigidly down the centre gutter of St Jude’s Terrace before eight o’cl…"
+    },
+    {
+      "number": 35,
+      "title": "GCSE Options Evening",
+      "dateSpan": "18 March 2024 – 3 May 2024",
+      "age": 14,
+      "schoolYear": "Year 9",
+      "keyLocations": [
+        "Alderwick Main Hall",
+        "Dulwich Village"
+      ],
+      "wordCount": 3357,
+      "startPage": 388,
+      "pageCount": 10,
+      "excerpt": "Mid-March brought cold, pale sunshine slanting obliquely across East Block’s grey terrazzo floor while Alderwick Academy distributed thick yellow Key Stage Four GCSE Options Prospectuses to every Year Nine boy during Mon…"
+    },
+    {
+      "number": 36,
+      "title": "The Yard Rain Gauge",
+      "dateSpan": "6 May 2024 – 31 May 2024",
+      "age": 14,
+      "schoolYear": "Year 9",
+      "keyLocations": [
+        "14 St Jude's Terrace rear yard",
+        "Rye Lane"
+      ],
+      "wordCount": 3476,
+      "startPage": 398,
+      "pageCount": 10,
+      "excerpt": "Early May Bank Holiday arrived cold and damp across Southwark on Monday morning, 6 May, wrapping St Jude’s Terrace in pale grey mist until nearly eleven o’clock while distant traffic hummed dimly along Rye Lane without w…"
+    },
+    {
+      "number": 37,
+      "title": "The Attic Cabinet Key",
+      "dateSpan": "3 June 2024 – 26 July 2024",
+      "age": 14,
+      "schoolYear": "Year 9",
+      "keyLocations": [
+        "14 St Jude's Terrace attic & hallway"
+      ],
+      "wordCount": 3597,
+      "startPage": 408,
+      "pageCount": 11,
+      "excerpt": "June opened dry and warm across Southwark on Monday morning, 3 June, turning East Block Corridor E stuffy by ten o’clock whenever tall transom lights stayed wedged only ten centimetres open above the terrazzo floor. Retu…"
+    },
+    {
+      "number": 38,
+      "title": "The St Bede's Summer Timetable",
+      "dateSpan": "1 August 2024 – 31 August 2024",
+      "age": 14,
+      "schoolYear": "Year 9 Summer",
+      "keyLocations": [
+        "St Bede's Academy Maths Wing",
+        "Dulwich Grove"
+      ],
+      "wordCount": 4057,
+      "startPage": 419,
+      "pageCount": 12,
+      "excerpt": "August opened dry and bright across Peckham on Thursday morning, 1 August, baking pale grey mortar dust across St Jude’s Terrace kerbstones while distant summer trains hummed steadily back and forth above Rye Lane viaduc…"
+    },
+    {
+      "number": 39,
+      "title": "The Windrush Line Platform",
+      "dateSpan": "2 September 2024 – 25 October 2024",
+      "age": 14,
+      "schoolYear": "Year 10 (GCSE begins Sept 2024)",
+      "keyLocations": [
+        "Peckham Rye station Windrush Line platforms",
+        "Rye Lane"
+      ],
+      "wordCount": 3863,
+      "startPage": 431,
+      "pageCount": 11,
+      "excerpt": "Year Ten began on Monday morning, 2 September beneath flat silver cloud that dimmed East Block’s white terrazzo floor before eight thirty, making overhead ceiling tubes feel sharply sterile across Corridor E. Stepping up…"
+    },
+    {
+      "number": 40,
+      "title": "The Missing Column in the Register",
+      "dateSpan": "4 November 2024 – 20 December 2024",
+      "age": 14,
+      "schoolYear": "Year 10",
+      "keyLocations": [
+        "14 St Jude's Terrace front parlour",
+        "Alderwick reprographics corridor"
+      ],
+      "wordCount": 3855,
+      "startPage": 442,
+      "pageCount": 11,
+      "excerpt": "November returned cold, wet, and early-dark across Southwark on Monday morning, 4 November, forcing Alderwick Academy to keep East Block’s ceiling tubes burning smoothly straight through afternoon periods while rain hiss…"
+    },
+    {
+      "number": 41,
+      "title": "A Birthday Without Noise",
+      "dateSpan": "6 January 2025 – 9 March 2025",
+      "age": "14 turning 15",
+      "schoolYear": "Year 10",
+      "keyLocations": [
+        "14 St Jude's Terrace bedroom & kitchen"
+      ],
+      "wordCount": 4411,
+      "startPage": 454,
+      "pageCount": 12,
+      "excerpt": "January opened with brittle freezing fog lingering past ten o’clock along St Jude’s Terrace, coating the dark green iron railings outside number fourteen with pale white rime frost and silencing footsteps up and down Rye…"
+    },
+    {
+      "number": 42,
+      "title": "The Easter Revision Alibi",
+      "dateSpan": "24 March 2025 – 16 May 2025",
+      "age": 15,
+      "schoolYear": "Year 10",
+      "keyLocations": [
+        "St Bede's Library",
+        "Lordship Lane"
+      ],
+      "wordCount": 4204,
+      "startPage": 466,
+      "pageCount": 12,
+      "excerpt": "Late March brought bright, gusty spring sunlight across Dulwich Village and sharp afternoon dust devils whirling dry dead leaves along East Dulwich Grove’s brick gutters as Alderwick Academy moved swiftly into final pre-…"
+    },
+    {
+      "number": 43,
+      "title": "The Skirting Nail",
+      "dateSpan": "19 May 2025 – 18 July 2025",
+      "age": 15,
+      "schoolYear": "Year 10",
+      "keyLocations": [
+        "14 St Jude's Terrace hallway",
+        "Peckham High Street"
+      ],
+      "wordCount": 3673,
+      "startPage": 478,
+      "pageCount": 11,
+      "excerpt": "Mid-May heat settled thick and dry across Southwark by Monday, 19 May, baking grey dust pale along the unshaded flagstones behind 14 St Jude’s Terrace and dropping the meniscus inside my father’s clear polycarbonate rain…"
+    },
+    {
+      "number": 44,
+      "title": "Toby's Final Warning",
+      "dateSpan": "1 September 2025 – 24 October 2025",
+      "age": 15,
+      "schoolYear": "Year 11 (begins Sept 2025)",
+      "keyLocations": [
+        "Alderwick Academy bike sheds",
+        "Dulwich Park perimeter path"
+      ],
+      "wordCount": 4080,
+      "startPage": 489,
+      "pageCount": 12,
+      "excerpt": "Year Eleven opened beneath crisp bright September sunshine on Monday morning, 1 September, warming the red-brick courtyard of Alderwick Academy early while eleven hundred returning boys filed back across freshly painted …"
+    },
+    {
+      "number": 45,
+      "title": "The St Bede's Audit",
+      "dateSpan": "3 November 2025 – 19 December 2025",
+      "age": 15,
+      "schoolYear": "Year 11 (GCSE Mocks)",
+      "keyLocations": [
+        "Alderwick exam hall",
+        "Bus 12 through Camberwell"
+      ],
+      "wordCount": 3758,
+      "startPage": 501,
+      "pageCount": 11,
+      "excerpt": "November opened sharp and iron-grey across Southwark as Year Eleven returned from October half-term straight into Alderwick Academy’s formal GCSE Mock Examination Fortnight inside the high-vaulted 1912 Main Hall. Leaving…"
+    },
+    {
+      "number": 46,
+      "title": "The Night Removal Van",
+      "dateSpan": "22 December 2025 – 4 January 2026",
+      "age": 15,
+      "schoolYear": "Year 11 Winter Holiday",
+      "keyLocations": [
+        "St Jude's Terrace street",
+        "Ethelred's bedroom window"
+      ],
+      "wordCount": 3551,
+      "startPage": 512,
+      "pageCount": 11,
+      "excerpt": "Winter holidays settled deep, frost-still, and unusually silent across St Jude’s Terrace on Monday morning, 22 December, coating the sixty-centimetre central brick pier between number twelve and number fourteen with thin…"
+    },
+    {
+      "number": 47,
+      "title": "Sixteen Candles in Silence",
+      "dateSpan": "5 January 2026 – 9 March 2026",
+      "age": "15 turning 16",
+      "schoolYear": "Year 11",
+      "keyLocations": [
+        "14 St Jude's Terrace hallway",
+        "Front door mat"
+      ],
+      "wordCount": 4482,
+      "startPage": 523,
+      "pageCount": 12,
+      "excerpt": "Spring term reopened across Alderwick Academy on Monday morning under dry frozen drizzle that blackened the slate ridge tiles along East Dulwich Grove and left slick damp crescents across the courtyard tarmac outside Blo…"
+    },
+    {
+      "number": 48,
+      "title": "The Cloister Walk in Dulwich",
+      "dateSpan": "16 March 2026 – 1 May 2026",
+      "age": 16,
+      "schoolYear": "Year 11",
+      "keyLocations": [
+        "Dulwich Picture Gallery",
+        "Gallery Road"
+      ],
+      "wordCount": 3971,
+      "startPage": 535,
+      "pageCount": 11,
+      "excerpt": "Monday morning brought wet March sleet rattling steadily across the wide zinc gutters above Alderwick Academy’s History wing while Year Eleven gathered in staggered noisy clusters outside Room H08 waiting for Gareth to u…"
+    },
+    {
+      "number": 49,
+      "title": "Exam Hall Geometry",
+      "dateSpan": "11 May 2026 – 26 June 2026",
+      "age": 16,
+      "schoolYear": "Year 11 (GCSE Exams)",
+      "keyLocations": [
+        "Alderwick sports hall",
+        "St Jude's Terrace front path"
+      ],
+      "wordCount": 4173,
+      "startPage": 546,
+      "pageCount": 12,
+      "excerpt": "GCSE examination season opened across Alderwick Academy on Monday morning, 11 May, under cool slate cloud that flattened the shadows across the bicycle yard and made the grey brick flanks of the main sports hall look dam…"
+    },
+    {
+      "number": 50,
+      "title": "August Results, Empty Corridor",
+      "dateSpan": "1 July 2026 – 28 August 2026",
+      "age": 16,
+      "schoolYear": "Post-GCSE Summer",
+      "keyLocations": [
+        "Alderwick Academy main gate",
+        "Peckham Rye"
+      ],
+      "wordCount": 3885,
+      "startPage": 558,
+      "pageCount": 11,
+      "excerpt": "July opened hot, dry, and flatly colourless over Peckham as six unbroken weeks of post-examination holiday stretched cleanly across St Jude’s Terrace without school bells, morning bus schedules, or timed seating plans to…"
+    },
+    {
+      "number": 51,
+      "title": "Camberwell Collegiate, Wing C",
+      "dateSpan": "7 September 2026 – 18 December 2026",
+      "age": 16,
+      "schoolYear": "Year 12 (Sixth Form begins)",
+      "keyLocations": [
+        "Camberwell Collegiate Wing C",
+        "Coldharbour Lane"
+      ],
+      "wordCount": 3738,
+      "startPage": 570,
+      "pageCount": 11,
+      "excerpt": "Sixth Form opened across Camberwell Collegiate on Monday morning, 7 September, under flat warm early-autumn haze that smelled faintly of hot bus exhaust along Peckham Road and fresh pale mortar dust drifting off scaffold…"
+    },
+    {
+      "number": 52,
+      "title": "Clara Vance Packs Her Tubes",
+      "dateSpan": "20 December 2026 – 2 January 2027",
+      "age": 16,
+      "schoolYear": "Year 12 Winter",
+      "keyLocations": [
+        "St Jude's Terrace",
+        "Peckham High Street agent board"
+      ],
+      "wordCount": 3501,
+      "startPage": 581,
+      "pageCount": 10,
+      "excerpt": "On Sunday morning, 20 December—two days after Camberwell Collegiate’s winter term closed and precisely four days before St Jude’s Terrace settled into its rigid midwinter quiet—bright clear frost turned the grey roof sla…"
+    },
+    {
+      "number": 53,
+      "title": "The Party-Wall Surveyor's Letter",
+      "dateSpan": "4 January 2027 – 9 March 2027",
+      "age": "16 turning 17",
+      "schoolYear": "Year 12",
+      "keyLocations": [
+        "14 St Jude's Terrace kitchen",
+        "Postbox on Rye Lane"
+      ],
+      "wordCount": 4222,
+      "startPage": 591,
+      "pageCount": 12,
+      "excerpt": "Spring term reopened across Camberwell Collegiate under pale frost mist on Monday morning, 4 January, yet inside 14 St Jude’s Terrace the house sounded unusually awake twenty minutes before my seven-thirty alarm rang ove…"
+    },
+    {
+      "number": 54,
+      "title": "Nadia's Aunt's Shoebox",
+      "dateSpan": "15 March 2027 – 23 July 2027",
+      "age": 17,
+      "schoolYear": "Year 12",
+      "keyLocations": [
+        "Brixton Hill flat",
+        "Camberwell Green"
+      ],
+      "wordCount": 4242,
+      "startPage": 603,
+      "pageCount": 12,
+      "excerpt": "Six days after turning seventeen inside that narrow seventy-eight-centimetre corridor, late winter weather turned abruptly mild and wet across Southwark, washing pale salt dust cleanly off St Jude’s Terrace flagstones an…"
+    },
+    {
+      "number": 55,
+      "title": "The Deptford Creek Draughting Studio",
+      "dateSpan": "1 August 2027 – 3 September 2027",
+      "age": 17,
+      "schoolYear": "Year 12 Summer",
+      "keyLocations": [
+        "Deptford Creek studio",
+        "Greenwich DLR footbridge"
+      ],
+      "wordCount": 3751,
+      "startPage": 615,
+      "pageCount": 10,
+      "excerpt": "August arrived heavy, dry, and flatly colourless over Southwark as five unbroken weeks of summer stillness enclosed 14 St Jude’s Terrace inside silent heat that lingered long past midnight behind shut upper sash windows.…"
+    },
+    {
+      "number": 56,
+      "title": "Gareth's Pastoral Leave",
+      "dateSpan": "6 September 2027 – 12 November 2027",
+      "age": 17,
+      "schoolYear": "Year 13 (begins Sept 2027)",
+      "keyLocations": [
+        "14 St Jude's Terrace front parlour",
+        "Camberwell Collegiate library"
+      ],
+      "wordCount": 3651,
+      "startPage": 625,
+      "pageCount": 10,
+      "excerpt": "Monday morning, 6 September 2027, opened crisp, pale, and briskly windy across Camberwell as Year Thirteen commenced inside Wing C under familiar grey concrete lintels and quiet corridor radiators humming steadily along …"
+    },
+    {
+      "number": 57,
+      "title": "The Unsealed Governors' Minutes",
+      "dateSpan": "15 November 2027 – 17 December 2027",
+      "age": 17,
+      "schoolYear": "Year 13",
+      "keyLocations": [
+        "Camberwell Collegiate Sixth Form library",
+        "Bus 35"
+      ],
+      "wordCount": 3909,
+      "startPage": 635,
+      "pageCount": 11,
+      "excerpt": "Mid-November fog hung yellow and stagnant across Camberwell Road on Monday afternoon, 15 November, dimming the fluorescent strip lamps along Wing C’s concrete mezzanine until the glass reading desks inside Camberwell Col…"
+    },
+    {
+      "number": 58,
+      "title": "Christmas Across Empty Chairbacks",
+      "dateSpan": "18 December 2027 – 2 January 2028",
+      "age": 17,
+      "schoolYear": "Year 13 Winter",
+      "keyLocations": [
+        "14 St Jude's Terrace kitchen & rear yard"
+      ],
+      "wordCount": 3948,
+      "startPage": 646,
+      "pageCount": 11,
+      "excerpt": "December frost settled thick and glass-bright along St Jude’s Terrace on Saturday morning, 18 December, turning number twelve’s dark bolted timber shutters silver-white along the window ledges while inside number fourtee…"
+    },
+    {
+      "number": 59,
+      "title": "The House Divided by Two Metres",
+      "dateSpan": "3 January 2028 – 9 March 2028",
+      "age": "17 turning 18",
+      "schoolYear": "Year 13",
+      "keyLocations": [
+        "14 St Jude's Terrace stairs",
+        "King's College Hospital waiting room"
+      ],
+      "wordCount": 4083,
+      "startPage": 657,
+      "pageCount": 12,
+      "excerpt": "Camberwell Collegiate reopened for spring Year Thirteen term on Monday morning, 3 January, under cold steady east sleet that slicked Peckham Road’s tarmac grey-black and turned Wing C’s concrete bicycle canopy wet and re…"
+    },
+    {
+      "number": 60,
+      "title": "The Unposted UCAS Reply",
+      "dateSpan": "20 March 2028 – 26 June 2028",
+      "age": 18,
+      "schoolYear": "Year 13 (A-Levels)",
+      "keyLocations": [
+        "Camberwell Collegiate exam hall",
+        "Clerkenwell St John's Square"
+      ],
+      "wordCount": 4058,
+      "startPage": 669,
+      "pageCount": 12,
+      "excerpt": "Twelve days after my eighteenth birthday staircase collapse, spring sunlight broke clean and hard over Peckham Rye Common while Camberwell Collegiate plunged quietly into final Easter revision sprints ahead of May’s writ…"
+    },
+    {
+      "number": 61,
+      "title": "Nadia's Last Tube Ride",
+      "dateSpan": "27 June 2028 – 13 August 2028",
+      "age": 18,
+      "schoolYear": "Post-A-Level Summer",
+      "keyLocations": [
+        "Waterloo Station concourse",
+        "Southbank concrete walkway"
+      ],
+      "wordCount": 3652,
+      "startPage": 681,
+      "pageCount": 11,
+      "excerpt": "Summer opened dry, windy, and bright across Southwark the morning after final written A-Level papers concluded at Camberwell Collegiate, emptying morning buses along Peckham Road of chattering uniformed sixth-formers and…"
+    },
+    {
+      "number": 62,
+      "title": "Marchmont Street, 104 Centimetres",
+      "dateSpan": "14 August 2028 – 30 October 2028",
+      "age": 18,
+      "schoolYear": "Early Adulthood (Post-A-Level)",
+      "keyLocations": [
+        "Marchmont Street WC1",
+        "14 St Jude's Terrace bedroom"
+      ],
+      "wordCount": 3856,
+      "startPage": 692,
+      "pageCount": 11,
+      "excerpt": "Thursday morning, 17 August 2028, brought crisp pale sunshine over Camberwell Road as I walked steadily into Wing C’s concrete lobby alone at eight forty-five to collect my sealed white A-Level examination slip from Dr K…"
+    },
+    {
+      "number": 63,
+      "title": "The Clerkenwell Plans Archive",
+      "dateSpan": "4 November 2028 – 22 December 2028",
+      "age": 18,
+      "schoolYear": "Adult / Clerk",
+      "keyLocations": [
+        "Haldane & Vane archive basement, Clerkenwell",
+        "Farringdon"
+      ],
+      "wordCount": 3795,
+      "startPage": 704,
+      "pageCount": 11,
+      "excerpt": "November settled early across Clerkenwell behind damp grey coal mist drifting up from the Thames valley along Farringdon Road until streetlamps along St John’s Square stayed burning weakly past ten o’clock each morning. …"
+    },
+    {
+      "number": 64,
+      "title": "The St Bede's Retirement Notice",
+      "dateSpan": "23 December 2028 – 7 January 2029",
+      "age": 18,
+      "schoolYear": "Adult",
+      "keyLocations": [
+        "Room 4B Marchmont Street",
+        "Russell Square"
+      ],
+      "wordCount": 3704,
+      "startPage": 715,
+      "pageCount": 11,
+      "excerpt": "Saturday morning, 23 December 2028, brought flat lead-grey winter sky pressing low above Bloomsbury’s square slate roofs as pale sleet hissed intermittently against Room 4B’s single tall rear sash window overlooking Marc…"
+    },
+    {
+      "number": 65,
+      "title": "Nineteen Years Without Moving",
+      "dateSpan": "8 January 2029 – 9 March 2029",
+      "age": "18 turning 19",
+      "schoolYear": "Adult",
+      "keyLocations": [
+        "Brunswick Centre Bloomsbury",
+        "Marchmont Street bedsit"
+      ],
+      "wordCount": 3572,
+      "startPage": 726,
+      "pageCount": 11,
+      "excerpt": "January opened grey, iron-cold, and steadily rain-lashed across Clerkenwell as Haldane & Vane returned smoothly to weekday routine on Monday morning, 8 January. Returning promptly at eight fifty-five to Desk Four beside …"
+    },
+    {
+      "number": 66,
+      "title": "The Stroke Ward Sightlines",
+      "dateSpan": "12 March 2029 – 28 June 2029",
+      "age": 19,
+      "schoolYear": "Adult",
+      "keyLocations": [
+        "King's College Hospital Denmark Hill",
+        "Ruskin Park edge"
+      ],
+      "wordCount": 3717,
+      "startPage": 737,
+      "pageCount": 10,
+      "excerpt": "Monday evening, 12 March 2029, brought cold persistent March mist drifting up from Denmark Hill’s quiet steep railway embankment across Ruskin Park’s wet iron railings as I stepped off the Overground train three stops so…"
+    },
+    {
+      "number": 67,
+      "title": "The Margate Care Home Ledger",
+      "dateSpan": "1 July 2029 – 30 September 2029",
+      "age": 19,
+      "schoolYear": "Adult",
+      "keyLocations": [
+        "Margate seafront",
+        "Victoria Coach Station"
+      ],
+      "wordCount": 3111,
+      "startPage": 747,
+      "pageCount": 9,
+      "excerpt": "July opened bright, dry, and dust-still across Bloomsbury as Haldane & Vane shifted smoothly into peak summer survey turnover across north and south London while Gareth remained silent inside Dulwich Community Rehabilita…"
+    },
+    {
+      "number": 68,
+      "title": "The Split-Instalment Completion Slip",
+      "dateSpan": "1 October 2029 – 15 November 2029",
+      "age": 19,
+      "schoolYear": "Adult",
+      "keyLocations": [
+        "Haldane & Vane microfiche room",
+        "St John's Square"
+      ],
+      "wordCount": 3549,
+      "startPage": 756,
+      "pageCount": 10,
+      "excerpt": "October opened brisk, wet, and unusually cold across Clerkenwell as early winter drizzle blackened St John’s Square’s Georgian brick cornices and forced Haldane & Vane’s cellar dehumidifiers up to steady continuous hum t…"
+    },
+    {
+      "number": 69,
+      "title": "The Buyer's Pre-Exchange Survey",
+      "dateSpan": "16 November 2029 – 22 December 2029",
+      "age": 19,
+      "schoolYear": "Adult",
+      "keyLocations": [
+        "Haldane & Vane office",
+        "14 St Jude's Terrace"
+      ],
+      "wordCount": 3289,
+      "startPage": 766,
+      "pageCount": 10,
+      "excerpt": "Late November chill settled cleanly across Peckham Rye and Clerkenwell alike while Haldane & Vane wrapped up final liquidator indexing across Roll B-22 (completing the entire Brenchley & Sons liquidation microfiche set t…"
+    },
+    {
+      "number": 70,
+      "title": "A Quiet Christmas in Marchmont Street",
+      "dateSpan": "23 December 2029 – 3 January 2030",
+      "age": 19,
+      "schoolYear": "Adult",
+      "keyLocations": [
+        "Room 4B Marchmont Street",
+        "Bloomsbury"
+      ],
+      "wordCount": 3230,
+      "startPage": 776,
+      "pageCount": 9,
+      "excerpt": "Sunday morning, 23 December 2029, opened frost-white and dead quiet across Bloomsbury as weak pale sunshine barely cleared the soot-stained slate chimney pots along Marchmont Street before thickening mist crept back acro…"
+    },
+    {
+      "number": 71,
+      "title": "Martin Hollis on St John's Square",
+      "dateSpan": "4 January 2030 – 28 February 2030",
+      "age": 19,
+      "schoolYear": "Adult",
+      "keyLocations": [
+        "Haldane & Vane reception, Clerkenwell",
+        "St John's Square"
+      ],
+      "wordCount": 3763,
+      "startPage": 785,
+      "pageCount": 11,
+      "excerpt": "Thursday morning, 4 January 2030, opened crisp, white-frosted, and utterly still across St John’s Square as Haldane & Vane resumed normal Clerkenwell operations ahead of spring’s packed residential survey calendar. Stepp…"
+    },
+    {
+      "number": 72,
+      "title": "The Last Night in the Corridor",
+      "dateSpan": "1 March 2030 – 9 March 2030",
+      "age": "19 turning 20",
+      "schoolYear": "Adult (20th Birthday)",
+      "keyLocations": [
+        "14 St Jude's Terrace 78 cm corridor",
+        "Room 4B Marchmont Street"
+      ],
+      "wordCount": 4021,
+      "startPage": 796,
+      "pageCount": 12,
+      "excerpt": "March opened cold, pale-skied, and sharply clear across London as dry east wind swept Marchmont Street’s swept granite kerbs clean of winter grit and brought early bright light slicing straight through Room 4B’s high rea…"
+    }
+  ]
+}

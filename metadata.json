@@ -1,0 +1,6 @@
+{
+  "name": "The Correct Width of a Corridor",
+  "description": "A complete fourteen-year London chronicle by Ethelred Fernsby (2016–2030), presented as a print-grade British English PDF edition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
